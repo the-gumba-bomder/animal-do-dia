@@ -5,5 +5,5 @@
 4. `previa/` executa o widget.js de verdade e desenha as prévias. São simulações, não capturas do celular.
 
 Os caminhos dentro dos scripts são os da pasta de trabalho original.
-Só Selva (2), Cerrado (3B), Gelo (5) e Recife (9) têm primeiro plano novo; os outros sete têm só o vidro novo, até a aprovação.
-Enquanto a versão é candidata, `widget.js` lê `camadas-b` desta branch. No merge, montar de novo com `RAMO=main`.
+Todos os 11 cenários têm primeiro plano na vertical. Na horizontal, Selva, Savana, Pradaria e Mar profundo ficam só com o vidro: nenhum elemento passava sem atrapalhar a leitura ou parecer solto.
+A versão instalada lê `fundos/camadas-b` da branch main (montar com `RAMO=main`).
