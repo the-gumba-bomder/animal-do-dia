@@ -32,6 +32,6 @@ if __name__=='__main__':
         full=iou(m,ras(flat(R)))
         for n in((68,) if k=='sucuri' else (56,64,72,80,92,105,120,135,150,170,190)):
             P=slim(R,n) if len(R)>n else R;v=iou(m,ras(flat(P)));best=(v,len(P),P) if best is None or v>best[0]+.002 else best
-            if v>=min(.971,full-.008) or len(P)==len(R):break
+            if v>=min(.969,full-.009) or len(P)==len(R):break
         v,n,P=best;old=iou(m,ras([tuple(map(float,q.split(' '))) for q in a['old'][1:-1].split('L')]));rep.append((round(v,3),round(old,3),n,len(R),k));tot+=n;out[k]=dict(cm=a['cm'],w=a['w'],h=a['h'],pts=[[int(round(x)),int(round(y))] for x,y in P])
     json.dump(out,open('sil.json','w'));rep.sort();print(tot,'pontos');print(rep[:14]);print('menor',rep[0],'mediana',rep[len(rep)//2])

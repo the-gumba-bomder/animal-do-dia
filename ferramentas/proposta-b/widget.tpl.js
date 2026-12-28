@@ -20,8 +20,9 @@ const ler = () => { const probs = new Map(), last = {}; let at = 0, have = 0, he
   const title = Object.fromEntries([..."animldo"].map(c => { const wide = num(16) + 100; let o = "", k; while ((k = num(17))) o += " Mlqz"[k] + (k === 1 ? [num(18), num(18)] : k === 2 ? [num(19), num(20)] : k === 3 ? [num(21), num(22), num(23), num(24)] : []).join(" "); return [c, [wide, o]]; }));
   const font = (chars, count, two) => { const parts = Array.from({ length: count }, () => { let px = 0, py = 0, u = 0, w = 0; return Array.from({ length: num(3) }, () => { let on = 1; return Array.from({ length: num(4) + 12 }, () => { on = bit(5e6 + on); px += num(6); py += num(7); if (two) { u += num(8); w += num(9); } return [px, py, u, w, on]; }); }); });
     return Object.fromEntries([...chars].map(c => { const wide = num(10) + 140, more = two ? num(11) : 0; return [c, [wide, more, Array.from({ length: num(12) + 1 }, (_, j) => j ? [parts[num(15)], num(14), num(14), two ? num(14) : 0, two ? num(14) : 0] : [parts[num(13)], 0, 0, 0, 0])]]; })); };
-  return { shapes, title, roman: font("@ROM@", @NP@, true), italic: font("@ITA@", @NPI@, false) }; };
-const { shapes, title, roman, italic } = ler();
+  // Por último, o primeiro plano de cada bioma, na vertical e na horizontal: x, y, largura e altura no cenário, x e y na imagem de camadas, a raiz (x e y) e 1 se passa sobre a foto.
+  return { shapes, title, roman: font("@ROM@", @NP@, true), italic: font("@ITA@", @NPI@, false), perto: Array.from({ length: 11 }, () => [0, 1].map(() => Array.from({ length: num(25) }, () => Array.from({ length: 9 }, (_, i) => num(26 + i))))) }; };
+const { shapes, title, roman, italic, perto } = ler();
 // A curva passa por todos os pontos, com quina só onde o contorno vira de verdade.
 const smooth = P => { const n = P.length, dir = P.map((p, i) => { const a = P[(i + n - 1) % n], c = P[(i + 1) % n], u = [p[0] - a[0], p[1] - a[1]], v = [c[0] - p[0], c[1] - p[1]], lu = Math.hypot(...u) || 1, lv = Math.hypot(...v) || 1, t = [0, 1].map(k => u[k] / lu * lv + v[k] / lv * lu), l = Math.hypot(...t) || 1, turn = (u[0] * v[0] + u[1] * v[1]) / lu / lv < 0.5 ? 0 : 1; return [t[0] / l * turn, t[1] / l * turn, Math.min(lv, 2 * lu) / 3, Math.min(lu, 2 * lv) / 3]; });
   return "M" + P[0].join(" ") + P.map((p, i) => { const j = (i + 1) % n, q = P[j], s = dir[i], e = dir[j]; return "C" + [p[0] + s[0] * s[2], p[1] + s[1] * s[2], q[0] - e[0] * e[3], q[1] - e[1] * e[3], q[0], q[1]].map(v => Math.round(v * 10) / 10).join(" "); }).join("") + "Z"; };
@@ -47,7 +48,7 @@ const outline = (line, x, y, st, plain) => once([line, x, y, st.wt, st.size, pla
   all.forEach((c, i) => { let g = "", gn = 0; if (c !== " ") for (const [part, dx, dy, bx, by] of letter(c, st.wt)[2]) { const at = p => [Math.round(x + (p[0] + p[2] * k + dx + bx * k) * s), Math.round(y - (p[1] + p[3] * k + dy + by * k) * s)];
       for (const ring of part) { const from = Math.max(0, ring.findIndex(p => p[4])), P = ring.map((_, j) => at(ring[(from + j) % ring.length])), on = ring.map((_, j) => ring[(from + j) % ring.length][4]); P.push(P[0]); on.push(1); let o = "M" + P[0].join(" "), m = 2, s0 = P[0];
         for (let i = 0, j = 1; j < P.length; j++) if (on[j]) { const p = P[i], q = P[j], u = P[i + 1], v = P[j - 1], f = (j - i - 1) * 2 / 3, c = [0, 1].map(k => p[k] + (u[k] - p[k]) * f), e = [0, 1].map(k => q[k] + (v[k] - q[k]) * f);
-          for (const z of plain ? [...(f ? [[0, 1].map(k => Math.round((p[k] + 3 * c[k] + 3 * e[k] + q[k]) / 8))] : []), q] : []) if (Math.hypot(z[0] - s0[0], z[1] - s0[1]) > 0.18 * st.size * 10) { o += "L" + z.join(" "); m++; s0 = z; }
+          for (const z of plain ? [...(f ? [[0, 1].map(k => Math.round((p[k] + 3 * c[k] + 3 * e[k] + q[k]) / 8))] : []), q] : []) if (Math.hypot(z[0] - s0[0], z[1] - s0[1]) > 0.21 * st.size * 10) { o += "L" + z.join(" "); m++; s0 = z; }
           if (!plain) { o += (f ? "C" + [...c, ...e].map(Math.round).join(" ") + " " : "L") + q.join(" "); m++; } i = j; }
         g += o + "Z"; gn += m; } }
     if (n + gn > 198) { out.push(d); d = ""; n = 0; } d += g; n += gn;
@@ -61,8 +62,6 @@ const words = (lines, st, room, shade, say = lines.join(" ")) => { const h = Mat
 const CORES = {@CORES@};
 // As partículas de cada bioma: cor, quantas, raio menor e maior, tipo (0 poeira ou neve, 1 semente, 2 bolha).
 const POEIRA = {@POEIRA@};
-// O primeiro plano: elementos inteiros do cenário, na vertical e na horizontal: x, y, largura e altura no cenário, x e y na imagem de camadas, a raiz (x e y) e 1 se passa sobre a foto.
-const PERTO = {@PERTO@};
 const G = RoundedCornerShape(18), RIM = fade("#E9D9C4", 0.34);
 @PAW@
 @DATAS@
@@ -87,7 +86,7 @@ widget = {
     const pane = ([x, y, w, h]) => Box(M.offset(x, y).size(w, h).dropShadow(G, Shadow({ radius: 10, color: fade("#000000", 0.2), offset: Offset(0, 3) })).clip(G), layer(ox - x, oy - y, 3072 * k),
       Box(M.fillMaxSize().background(Brush.verticalGradient([[0, white(0.1)], [0.4, white(0.05)], [1, white(0.05)]])).border(1, Brush.verticalGradient([[0, white(0.22)], [0.2, white(0.12)], [0.85, white(0.07)], [1, white(0.12)]]), G)));
     // Um elemento entra só se a raiz está fora da superfície e se ele não avança na área de leitura.
-    const near = (over, [a, b, c, d], left = 0, high = 0) => (PERTO[bioma]?.[lying ? 1 : 0] ?? []).filter(([x, y, w, h, , , rx, ry, ph]) => { const X = ox + rx * k, Y = oy + ry * k, wide = Math.min(ox + (x + w) * k, a + c) - Math.max(ox + x * k, a), tall = Math.min(oy + (y + h) * k, b + d) - Math.max(oy + y * k, b); return !!ph === over && !(X > a && X < a + c && Y > b && Y < b + d) && Math.min(wide, tall) > 2 && Math.min(wide, tall) < (over ? c * 0.09 : Math.min(c, d) * 0.26); })
+    const near = (over, [a, b, c, d], left = 0, high = 0) => perto[bioma - 1][lying ? 1 : 0].filter(([x, y, w, h, , , rx, ry, ph]) => { const X = ox + rx * k, Y = oy + ry * k, wide = Math.min(ox + (x + w) * k, a + c) - Math.max(ox + x * k, a), tall = Math.min(oy + (y + h) * k, b + d) - Math.max(oy + y * k, b); return !!ph === over && !(X > a && X < a + c && Y > b && Y < b + d) && Math.min(wide, tall) > 2 && Math.min(wide, tall) < (over ? c * 0.09 : Math.min(c, d) * 0.26); })
       .map(([x, y, w, h, px, py]) => Box(M.offset(ox + x * k - left, oy + y * k - high).size(w * k, h * k).clip(RectangleShape), layer(-px * k, -py * k, 600 * k)));
     // Partículas espalhadas sem se juntar. Uma em cada cinco fica ao lado da foto.
     const dust = () => { const [color, count, thin, thick, kind] = POEIRA[bioma], part = (i, f) => (i * f + bioma * 0.37 + 0.13) % 1;

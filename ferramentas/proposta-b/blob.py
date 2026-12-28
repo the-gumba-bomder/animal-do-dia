@@ -45,6 +45,13 @@ def tab(table,parts,two):
                 if two:e.num(14,off[1][0]-off[0][0]);e.num(14,off[1][1]-off[0][1])
 p,t=glyphs([R,Bo],rom);pi,ti=glyphs([I],ita)
 pecas(p,1);tab(t,p,1);n2=len(e.o);pecas(pi,0);tab(ti,pi,0);n3=len(e.o)
+# primeiro plano: para cada bioma de 1 a 11, vertical e horizontal
+G=json.load(open('g.json'))
+for b in ['1','2','3','4','5','6','7','8','9','10','3B']:
+    for o in 'vh':
+        e.num(25,len(G[b+o]))
+        for g in G[b+o]:
+            for i,v in enumerate(g):e.num(26+i,v)
 blob=e.done();print('silhuetas',n1,'romana',n2-n1,'itálica',n3-n2,'bytes; texto final',len(blob))
 # entrelaçamento de pares que aparecem nos textos
 def kern(font,txts,w):

@@ -13,7 +13,6 @@ R={'BICHOS':cut('const INAT','// Silhuetas do').rstrip(),
  'DEDO':B['sil']['dedo'][3],'BLOB':B['blob'],'ROM':B['rom'],'ITA':B['ita'],'NP':str(B['np']),'NPI':str(B['npi']),
  'CORES':', '.join(f'{k}: '+json.dumps([v[1],v[2],v[4],SH[int(k)]],separators=(",",":")) for k,v in C.items()),
  'POEIRA':', '.join(f'{n(k)}: '+json.dumps(v,separators=(",",":")) for k,v in PO.items()),
- 'PERTO':', '.join(f'{n(b)}: '+json.dumps([G[b+'v'],G[b+'h']],separators=(",",":")) for b in ['2','3B','5','9'] if G[b+'v'] or G[b+'h']),
  'PAW':cut('const PAW','\n'),'DATAS':cut('const DAY','const START').rstrip(),'CENARIO':cut('const frameOf','\n\nwidget').rstrip(),'RAMO':RAMO,'NOITES':'1'}
 assert '"' not in B['blob'] and '\\' not in B['blob']
 from urllib.parse import unquote
