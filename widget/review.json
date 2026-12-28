@@ -1,0 +1,86 @@
+{
+ "small": {
+  "code": "ERW",
+  "sees": "The title, 1 photo frame with paw and arrow, a card with a person and an orange jaguar, and a pale glass panel with Onça-pintada, Panthera onca and 2 whole lines of fact. A few pale squares at the panel edges are the image placeholders of the leaf cutouts, under the words, with tiny faint specks of dust.",
+  "worst": "The size has no number here, only the two silhouettes side by side.",
+  "fault": "none"
+ },
+ "wide": {
+  "code": "SDU",
+  "sees": "The title, 1 photo frame, a card with person, jaguar and '70 cm', and at the right a pale glass panel with Onça-pintada, Panthera onca and 4 whole lines of fact. A few pale squares at the panel edges are the image placeholders of the leaf cutouts, under the words, with tiny faint specks of dust.",
+  "worst": "The photo frame is narrower than the size card under it, so their sides do not line up.",
+  "fault": "none"
+ },
+ "tall": {
+  "code": "LXA",
+  "sees": "The title, 1 photo frame, a card with person, jaguar and '70 cm', and a pale glass panel with the name, Panthera onca and 5 whole lines of the fact. No cutout square here, only tiny faint specks of dust.",
+  "worst": "Where it lives is out of view until the list scrolls.",
+  "fault": "none"
+ },
+ "large": {
+  "code": "KVR",
+  "sees": "The title, a photo frame, a card with person, jaguar, '70 cm até o ombro' and 'Pessoa: 1,70 m', and a pale glass panel with name, Latin name, 3 lines of fact and Onde vive. A few pale squares at the panel edges are the image placeholders of the leaf cutouts, under the words, with tiny faint specks of dust.",
+  "worst": "A strip under 'Onde vive' in the lower panel stays empty.",
+  "fault": "none"
+ },
+ "small-later": {
+  "code": "AJJ",
+  "sees": "The title, 1 photo frame with paw and arrow, a card with a white hand and a cream prairie dog, and a pale glass panel with Cão-da-pradaria, Cynomys ludovicianus on 2 lines and 1 whole line of fact. A few pale squares at the panel edges are the image placeholders of the leaf cutouts, under the words, with tiny faint specks of dust.",
+  "worst": "The size has no number here, and the second line of the fact is a cut row of the scrolling list.",
+  "fault": "none"
+ },
+ "wide-later": {
+  "code": "TCR",
+  "sees": "The title, 1 photo frame, a card with a hand, a prairie dog and '40 cm', and at the right a pale glass panel with Cão-da-pradaria, Cynomys ludovicianus on 2 lines and 3 whole lines of fact. A few pale squares at the panel edges are the image placeholders of the leaf cutouts, under the words, with tiny faint specks of dust.",
+  "worst": "The photo frame is narrower than the size card under it, so their sides do not line up.",
+  "fault": "none"
+ },
+ "tall-later": {
+  "code": "THY",
+  "sees": "The title, 1 photo frame, a card with a hand, a prairie dog and '40 cm', and a pale glass panel with the name, the Latin name on 2 lines and 4 whole lines of fact. No cutout square here, only tiny faint specks of dust.",
+  "worst": "The name reaches close to the right side of the glass panel.",
+  "fault": "none"
+ },
+ "large-later": {
+  "code": "LPS",
+  "sees": "The title, a photo frame, a card with a hand, a prairie dog, '40 cm sem a cauda' and 'Mão: 18 cm', and a pale glass panel with name, Latin name, 3 lines of fact and Grandes Planícies da América do Norte. A few pale squares at the panel edges are the image placeholders of the leaf cutouts, under the words, with tiny faint specks of dust.",
+  "worst": "The upper third of the size card stays empty over the prairie dog.",
+  "fault": "none"
+ },
+ "small-least": {
+  "code": "LPG",
+  "sees": "No title, 1 small photo frame with an arrow over part of the paw, a card with person and jaguar, and a pale glass panel with Onça-pintada and Panthera onca on 2 lines each and the word Mata. A few pale squares at the panel edges are the image placeholders of the leaf cutouts, under the words, with tiny faint specks of dust.",
+  "worst": "The arrow disc takes much of the tiny photo frame.",
+  "fault": "none"
+ },
+ "wide-least": {
+  "code": "BLB",
+  "sees": "No title, 1 photo frame over a card with person and jaguar, and at the right a pale glass panel with Onça-pintada, Panthera onca and the start of the fact. A few pale squares at the panel edges are the image placeholders of the leaf cutouts, under the words, with tiny faint specks of dust.",
+  "worst": "Only the first words of the fact show before the list scrolls.",
+  "fault": "none"
+ },
+ "wide-flat": {
+  "code": "XRP",
+  "sees": "1 photo frame with paw and arrow at the left and a pale glass panel with Onça-pintada, Panthera onca and 'Mata mamíferos' at the right. A few pale squares at the panel edges are the image placeholders of the leaf cutouts, under the words, with tiny faint specks of dust.",
+  "worst": "The silhouettes for the size are missing in this very flat cell.",
+  "fault": "none"
+ },
+ "tall-least": {
+  "code": "MZT",
+  "sees": "A small title, 1 photo frame, a card with person and jaguar, and a pale glass panel with Onça-pintada and Panthera onca on 2 lines each and the word Mata. No cutout square here, only tiny faint specks of dust.",
+  "worst": "Only the first word of the fact shows before the list scrolls.",
+  "fault": "none"
+ },
+ "large-least": {
+  "code": "YGZ",
+  "sees": "The title, a photo frame, a card with person, jaguar and '70 cm', and a pale glass panel with the name, Latin name and 2 whole lines of the fact. A few pale squares at the panel edges are the image placeholders of the leaf cutouts, under the words, with tiny faint specks of dust.",
+  "worst": "The third line of the fact is a cut row of the scrolling list.",
+  "fault": "none"
+ },
+ "large-high": {
+  "code": "ENM",
+  "sees": "The title, 1 wide photo frame, a card with person, jaguar, 'Pessoa: 1,70 m' and '70 cm até o ombro', and a pale glass panel with name, Latin name, 3 lines of fact and Onde vive. A few pale squares at the panel edges are the image placeholders of the leaf cutouts, under the words, with tiny faint specks of dust.",
+  "worst": "The silhouettes are small in a wide card with empty room at both sides.",
+  "fault": "none"
+ }
+}

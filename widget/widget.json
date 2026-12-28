@@ -1,0 +1,31 @@
+{
+ "harness": "2.0",
+ "platform": "android",
+ "name": "Animal do Dia",
+ "prompt": "Widget Animal do dia, no estilo e layout do Baleia do dia, com o cenário do bioma no lugar do fundo do mar. Teste do bioma 2, a selva úmida, começando pela onça-pintada: foto real inteira, nome, nome científico, curiosidade de biologia, onde vive e próximos dias, um animal por dia, com os fundos vertical e horizontal do GitHub. Change: sem nome do bioma, o nome do animal sempre à mostra ao rolar, escala com pessoa ou mão, sem próximos dias, e o fundo em resolução cheia. Change: incluir os biomas 1 e 3, com os animais, os tamanhos para a escala e os painéis na cor de cada cenário, sem repetir bioma em dias seguidos. Change: os dois painéis de baixo viram vidro fosco quase incolor, com o cenário desfocado de verdade atrás, branco a 5%, borda fina com reflexo e texto com sombra discreta. Change: incluir os biomas 3B e 4 a 10 com todos os animais, 70 no total, e a ponta de um dedo como escala dos minúsculos. Change: desfoque do vidro 60% menor e profundidade em camadas, com recortes nítidos do próprio cenário passando na frente da borda dos painéis, sombra de contato e poucas partículas de cada ambiente.",
+ "look": {
+  "level": 3,
+  "style": "Clareira",
+  "manner": true,
+  "idea": "O animal de hoje em foto e curiosidade",
+  "hero": "A fotografia real e o nome do animal",
+  "archetype": "picture",
+  "palette": "cores do cenário de cada bioma, vidro claro e creme",
+  "type": "título em Fraunces desenhada, textos em sans padrão"
+ },
+ "hosts": [
+  "raw.githubusercontent.com",
+  "upload.wikimedia.org",
+  "thumb.wikimedia.org",
+  "inaturalist-open-data.s3.amazonaws.com"
+ ],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "asked",
+   "words": "um animal por dia",
+   "every": 1440
+  }
+ ]
+}
