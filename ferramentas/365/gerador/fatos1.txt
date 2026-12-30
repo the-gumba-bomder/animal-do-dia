@@ -1,0 +1,73 @@
+0|Florestas da ilha de Bornéu|O filhote mama por seis anos ou mais. É uma das infâncias mais longas entre os mamíferos, com um parto a cada oito anos.|1,3 m|de altura|H130|2|0|wean|birth interval|eight years
+1|Mata Atlântica, do Rio de Janeiro ao Paraná|Vive em grupos pacíficos e se cumprimenta com abraços. A cauda segura galhos e tem a ponta sem pelos, como a palma da mão.|60 cm|de corpo|H115|0|0|prehensile|embrac|hug
+2|Mata Atlântica, do Brasil à Argentina|O ronco vem do osso hioide, que é oco e enorme e funciona como caixa de som na garganta. A febre amarela mata muitos deles.|55 cm|de corpo|W75|1|0|hyoid|yellow fever
+3|Boa parte da América do Sul|As fêmeas andam em bando com os filhotes, e os machos adultos vivem sozinhos. Os tornozelos giram para descer da árvore de cabeça.|50 cm|de corpo|W80|3|1|ankle|solitary|head first
+4|Mata Atlântica, do Brasil ao Uruguai|Os espinhos são pelos duros que se soltam ao toque, mas ele não os lança. A cauda agarra galhos pela parte de cima.|45 cm|de corpo|W70|0|0|prehensile|quill|spine
+5|Sul de Madagascar|Os machos fazem guerras de cheiro: esfregam as glândulas do pulso na cauda e a balançam na direção do rival. As fêmeas mandam.|42 cm|de corpo|H75|0|0|stink|dominan
+6|Madagascar|Bate na madeira com o dedo do meio, fino e comprido, escuta onde há larvas ocas por baixo, rói e as pesca com o mesmo dedo.|40 cm|de corpo|W85|0|1|tap|middle finger|third
+7|Ilhas do sul das Filipinas|Cada olho é quase do tamanho do cérebro e não gira na órbita. Em troca, a cabeça vira cerca de 180 graus para cada lado.|13 cm|de corpo|H16|0|2|180|brain|ultras
+8|Florestas de neblina da Colômbia e do Equador|Só foi reconhecido como espécie em 2013. Um deles viveu num zoológico nos anos 1970, confundido com outro parente.|35 cm|de corpo|W75|3|2|2013|zoo
+9|Mata Atlântica, do Brasil à Argentina|O bico enorme é leve, feito de uma espuma de osso coberta de queratina. Ele engole frutos inteiros e espalha as sementes.|45 cm|de comprimento|H48|0|0|bill|fruit
+10|Mata Atlântica, do Brasil à Argentina|As penas turquesa não têm pigmento azul. A cor nasce da estrutura delas, que espalha a luz. Anda em bandos pela copa.|13 cm|de comprimento|W14|0|0|flock|cm
+11|Mata Atlântica, do Brasil à Argentina|Vários machos dançam em fila para uma só fêmea, saltando um sobre o outro. Em geral, só o macho dominante se acasala.|13 cm|de comprimento|W14|2|1|dance|lek|display
+12|Do sul do México ao Panamá|A cauda do macho pode passar de 80 cm. O verde vem da estrutura das penas, que muda com a luz, e não de pigmento verde.|38 cm|sem a cauda longa|H100|0|3|iridescen|tail|streamer
+13|Mata Atlântica, do Brasil à Argentina|O macho canta como um martelo na bigorna, som ouvido de muito longe. A pele nua e esverdeada da garganta deu o nome em latim.|28 cm|de comprimento|H30|1|0|loud|throat|bare
+14|Mata Atlântica, do Brasil à Argentina|Engole frutos de palmito e espalha as sementes. A caça e o corte do palmito a tiraram de boa parte da mata.|70 cm|de comprimento|W72|0|0|palm|hunting|endangered
+15|Malásia, Sumatra, Java e Bornéu|A fêmea se fecha no oco da árvore com uma parede de lama e fezes. O macho leva comida pela fresta por cerca de três meses.|1 m|de comprimento|H95|2|1|seal|mud|male
+16|Nova Guiné|Os machos se reúnem numa árvore, se penduram e abrem as plumas vermelhas. A fêmea escolhe um e cria os filhotes sozinha.|34 cm|sem as plumas|H60|0|0|lek|plume|display
+17|Litoral de São Paulo, Paraná e Santa Catarina|Dorme e faz ninho em ilhas do litoral e voa em pares até a mata do continente para comer. Quase toda a espécie vive no Paraná.|36 cm|de comprimento|H37|1|2|island|Paran|roost
+18|Leste de Madagascar|A cauda parece uma folha seca, com falhas e tudo. Sem pálpebras, ela limpa os olhos com a língua.|9 cm|de comprimento|W9|0|0|leaf|eyelid|tongue
+19|Florestas do Sudeste Asiático|Abre as costelas como varetas de guarda-chuva, estica a pele entre elas e plana de uma árvore a outra.|20 cm|com a cauda|W20|2|0|rib|glid
+20|Do México ao norte da Argentina|Uma das maiores cobras das Américas, e sem veneno perigoso. Ameaçada, infla o pescoço e vibra a cauda.|2,5 m|de comprimento|W90|1|0|neck|tail|longest|venom
+21|Do sul do México à Colômbia|De dia, dorme com o verde à mostra. Se é incomodada, abre os olhos vermelhos e mostra os flancos azuis para assustar.|6 cm|de comprimento|W8|1|0|startle|red eye|blue
+22|Mata Atlântica, do Sudeste ao Sul|Os chifres são dobras de pele na pálpebra que quebram o contorno do corpo. Entre folhas secas, ele quase some.|6 cm|de comprimento|W7|1|2|horn|leaf|eyelid
+23|Florestas do centro-oeste da África|É o maior primata vivo, mas come sobretudo folhas, brotos e frutos. Toda noite, cada adulto monta um ninho novo para dormir.|1,7 m|em pé|H140|0|m2|nest|largest|fruit
+24|Florestas e savanas da África equatorial|Pesca cupins com gravetos que ele mesmo prepara, e cada grupo tem suas técnicas. Os filhotes aprendem olhando os adultos.|1,2 m|em pé|H105|0|1|tool|termite|culture
+25|República Democrática do Congo|As fêmeas formam alianças e costumam ter mais poder que os machos. Com o chimpanzé, é o nosso parente vivo mais próximo.|1,15 m|em pé|H95|1|0|female|closest|dominan
+26|República Democrática do Congo|É o único parente vivo da girafa. A língua, azulada e com uns 35 cm ou mais, alcança folhas e até limpa as orelhas.|1,5 m|até o ombro|H185|1|0|tongue|giraff
+27|Da Venezuela ao norte da Argentina|A tromba curta agarra folhas e serve de respirador na água. O filhote nasce listrado, camuflado como uma melancia.|1 m|até o ombro|W205|0|0|snorkel|stripe|snout|proboscis
+28|Arredores de Manaus, no Amazonas|Vive só numa área pequena em volta de Manaus. É um dos primatas mais ameaçados da Amazônia, cercado pela cidade.|25 cm|de corpo|H50|0|0|Manaus|endangered
+29|Várzeas do oeste da Amazônia|O rosto vermelho não tem pigmento: é o sangue sob a pele fina. Rosto pálido pode indicar malária ou doença.|45 cm|de corpo|W58|0|0|malaria|face|red
+30|Florestas da América Central e do Sul|É o menor dos tamanduás e vive nas árvores. De dia, dorme enrolado; à noite, come milhares de formigas.|20 cm|de corpo|W34|3|m6|smallest|ants|silk
+31|Do sul dos Estados Unidos à Argentina|Cada pelagem tem um desenho único, como uma impressão digital. Caça à noite, no chão, e também nada e sobe em árvores.|45 cm|até o ombro|W125|0|2|unique|nocturnal|climb|swim
+32|Da Índia ao leste da Rússia|As listras estão também na pele, e não há dois tigres iguais. É o maior dos felinos e nada muito bem.|95 cm|até o ombro|W270|1|2|stripe|swim|largest
+33|Sudeste Asiático|As escamas são de queratina, como as nossas unhas. Sem dentes, ele mói formigas no estômago com pedrinhas e espinhos da parede.|50 cm|de corpo|W90|0|0|scale|keratin|teeth|stone
+34|Do sul ao sudeste da Ásia|A ponta da tromba tem um só dedo, e a do africano tem dois. Ele se reconhece no espelho, coisa rara entre os animais.|2,7 m|até o ombro|H280|0|1|mirror|finger|tip
+35|Florestas da América do Sul|Come argila em barrancos. Uma hipótese é que ela neutralize toxinas das sementes; outra, que forneça sódio.|90 cm|com a cauda|H88|0|0|clay|sodium
+36|Amazônia e bacia do Orinoco|Fermenta folhas no papo, como a vaca no estômago. O filhote nasce com garras nas asas e escala os galhos com elas.|65 cm|de comprimento|H62|0|0|ferment|claw
+37|Norte da Amazônia e Guianas|Cada macho limpa um palco no chão da mata e dança nele. A fêmea faz sozinha o ninho de barro nas rochas.|28 cm|de comprimento|H30|x:Cotingidae:0|0|lek|rock|mud
+38|Floresta Amazônica|O canto parece uma flauta com escala musical: usa intervalos próximos da oitava e da quinta, que soam bem para nós.|12 cm|de comprimento|W13|0|2|octave|song|interval
+39|Nova Guiné e nordeste da Austrália|O macho choca os ovos e cuida dos filhotes por meses. A garra de dentro do pé tem até 12 cm e fere de verdade.|1,6 m|de altura|H160|1|m5|incubat|claw|male
+40|Florestas da América do Sul e Mata Atlântica|É a maior víbora das Américas. Ao contrário das outras víboras daqui, ela põe ovos, e a mãe os vigia.|2,5 m|de comprimento|W65|3|3|longest|eggs|lay
+41|Do norte da América do Sul à Argentina|O aperto corta a circulação da presa em segundos, antes da asfixia. Tem restos de pernas: um par de esporas junto à cloaca.|2,5 m|de comprimento|W70|0|0|spur|constrict|blood
+42|Bacia Amazônica|Sente o calor da presa por fossetas nos lábios. O filhote nasce vermelho ou laranja e fica verde ao crescer.|1,8 m|de comprimento|W45|0|0|juvenile|pit|green
+43|De Honduras ao Panamá|Corre sobre a água: bate os pés tão rápido que forma bolsas de ar e não afunda. Também mergulha para se esconder.|60 cm|com a cauda|W60|0|2|water|run
+44|Amazônia e Mata Atlântica|Come frutos e espalha as sementes pela floresta. É uma das maiores tartarugas terrestres do continente e vive décadas.|45 cm|de casco|W50|1|2|seed|fruit|largest
+45|Camarões e Guiné Equatorial|A maior rã viva passa de 3 kg. O macho empurra pedras e cava pequenas piscinas para os girinos. Ela não coaxa: assobia.|30 cm|de comprimento|W32|2|m0|nest|rock|largest|whistl
+46|Guianas e norte do Brasil|O veneno da pele vem da dieta de formigas e ácaros. Criada em cativeiro, com outra comida, ela perde a toxina.|4,5 cm|de comprimento|W5|0|0|toxi|diet|captiv
+47|América do Sul, a leste dos Andes|Parece minhoca, mas é um anfíbio. Os filhotes comem a pele da mãe, que engorda para isso, e ainda bebem um leite dela.|40 cm|de comprimento|W28|0|0|skin|milk|feed
+48|África ao sul do Saara e oeste da Índia|É o único felino que vive em grupos grandes. A juba escura indica boa saúde e testosterona alta, e as fêmeas preferem.|1,2 m|até o ombro|W270|2|m2|mane|social|dark
+49|África e uma pequena população no Irã|O mais rápido em terra: passa de 90 km/h. As garras quase não recolhem e servem de travas, e a cauda ajuda nas curvas.|80 cm|até o ombro|W195|1|1|claw|tail|km/h|speed
+50|África e sul da Ásia|Leva para cima da árvore presas mais pesadas que ele, longe de leões e hienas. É o grande felino mais espalhado do mundo.|65 cm|até o ombro|W200|3|0|tree|carr|range
+51|África ao sul do Saara|É mais parente do gato que do cachorro. As fêmeas mandam no clã, são maiores e nascem com níveis altos de andrógenos.|80 cm|até o ombro|W155|1|0|female|androgen|clan
+52|África ao sul do Saara|Tem só quatro dedos nas patas da frente. O bando vota antes de caçar: quanto mais espirros, maior a chance de sair.|70 cm|até o ombro|H98|2|3|sneez|toe|dewclaw
+53|Leste e sul da África|As listras atrapalham o pouso de moscas que picam, segundo experimentos com capas listradas. Nenhum desenho se repete.|1,3 m|até o ombro|W240|1|m1|fly|flies|stripe
+54|Sul da África|O nome não vem da cor: ele é cinza. O lábio reto e largo corta capim rente ao chão, como um aparador de grama.|1,75 m|até o ombro|W380|0|2|lip|graz|wide
+55|Leste e sul da África|O lábio de cima termina em bico e agarra ramos. O chifre é só queratina, sem osso, e cresce de novo se for cortado.|1,6 m|até o ombro|W340|1|0|lip|keratin|brows
+56|Leste e sul da África|Os filhotes nascem quase todos nas mesmas semanas e ficam em pé em minutos. Assim, os predadores não dão conta.|1,35 m|até o ombro|W220|0|0|calv|minutes|migrat
+57|África ao sul do Saara|Ajoelha para pastar e tem calos nos punhos. À noite, entra de ré na toca, com as presas viradas para a saída.|70 cm|até o ombro|W135|0|1|burrow|kneel|knee|callus
+58|África ao sul do Saara|É o único vivo da sua ordem. Cava uma toca em minutos e tem dentes sem esmalte, feitos de centenas de tubinhos.|1,2 m|de corpo|W175|1|1|order|tube|dig
+59|Savanas da África|É uma ave de rapina que caça a pé. Mata cobras a pisões, com força de cerca de cinco vezes o próprio peso.|1,2 m|de altura|H125|1|0|kick|snake|force
+60|Do Sahel ao leste da África|Um deles se chocou com um avião a 11.300 m de altura. A hemoglobina dele prende oxigênio mesmo no ar rarefeito.|90 cm|de comprimento|H92|0|1|11,300|aircraft|hemoglobin|oxygen
+61|África ao sul do Saara|Faz as fezes escorrerem pelas pernas para se refrescar. A cabeça pelada não suja tanto quando ele come carniça.|2,6 m|de asa a asa|W260|1|1|leg|defecat|bald|naked
+62|Savanas do sul da África|Vive em grupos em que só um casal cria, com ajuda dos outros. Em média, cria um filhote até voar a cada nove anos.|1 m|de comprimento|H92|0|m0|nine years|cooperative|group
+63|Savanas do leste e do sul da África|Não é preta por fora: o nome vem do interior escuro da boca. É das cobras mais rápidas, e o veneno para os músculos.|2,5 m|de comprimento|W110|2|m2|mouth|speed|neurotoxi
+64|Oeste e centro da África|Assustada, enrola-se numa bola com a cabeça no meio. A mãe se enrola nos ovos e os guarda por cerca de dois meses.|1,2 m|de comprimento|W44|2|m5|ball|incubat|egg
+65|Savanas do leste e do sul da África|Come ossos e fezes de hiena para obter cálcio para o casco. A bexiga guarda água para os meses secos.|45 cm|de casco|W50|1|0|bone|calcium|hyena|water
+66|Sul da África|Passa até meses enterrada num casulo de pele morta. O macho vigia os girinos e cava canais até outra poça se a água seca.|20 cm|de comprimento|W22|0|2|cocoon|channel|tadpole
+67|América do Sul, a leste dos Andes|A garra do meio passa de 20 cm, uma das maiores entre os animais vivos. As tocas dele abrigam dezenas de outras espécies.|90 cm|de corpo|W145|0|m4|claw|burrow|species
+68|Caatinga e parte do Cerrado|Fecha-se numa bola perfeita, com cabeça e cauda encaixadas como tampas. Foi o mascote da Copa de 2014.|25 cm|de corpo|W30|0|0|ball|World Cup|mascot
+69|Do Canadá ao sul do Chile|Tem a maior distribuição entre os mamíferos terrestres nativos das Américas. Não ruge: ronrona, como um gato grande.|70 cm|até o ombro|W200|1|0|range|purr|roar
+70|Campos do Brasil, da Argentina e do Uruguai|O macho tem glândulas nos cascos com cheiro de alho, que se sente a mais de um quilômetro. Troca os chifres todo ano.|70 cm|até o ombro|H115|1|0|garlic|scent|antler|smell
+71|Boa parte da América do Sul|Come de tudo, até caranguejos, e espalha sementes de frutas. O casal anda junto e chama um ao outro com assobios longos.|40 cm|até o ombro|W95|2|0|crab|pair|whistl|fruit
+72|Cerrado|Vive só no Brasil e come sobretudo cupins. Os dentes são pequenos para um canídeo, bons para insetos e não para carne.|30 cm|até o ombro|W90|1|0|termite|teeth|insect|Brazil
