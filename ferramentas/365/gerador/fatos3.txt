@@ -1,0 +1,81 @@
+147|Desertos do sudoeste dos Estados Unidos|Guarda água na bexiga, até 40% do peso. Se for assustada e urinar, pode perder a reserva da seca inteira.|30 cm|de casco|W34|0|1|bladder|water|40
+148|Deserto do Namibe|De manhã, escurece o lado virado para o sol e deixa o outro claro, para não perder calor. Vive no chão, sem árvores.|14 cm|sem a cauda|W22|0|3|black|color|colour|morning|ground
+149|Desertos dos EUA e do México|Passa quase o ano enterrado e sai com o barulho da chuva. Os girinos viram sapos em pouco mais de uma semana.|7 cm|de comprimento|W8|2|0|days|tadpole|rain|metamorph
+150|Montanhas do centro da China|O sexto dedo é um osso do punho que virou polegar para segurar bambu. Come mais de 12 kg por dia e aproveita pouco.|1,5 m|de corpo|W155|0|m0|thumb|bamboo|kg
+151|Himalaia e sul da China|Tem o mesmo falso polegar do panda-gigante, mas não é urso. Os dois chegaram a ele por caminhos separados.|55 cm|de corpo|W100|0|0|thumb|bamboo|converg
+152|Altiplano dos Andes|Tem o sangue cheio de glóbulos vermelhos ovais, bons para o ar rarefeito. A lã está entre as fibras mais finas do mundo.|85 cm|até o ombro|H140|1|1|wool|fib|fine|altitude|hemoglobin
+153|Planalto do Tibete|Tem pulmões e coração grandes, e o sangue dele prende melhor o oxigênio. Passa mal no calor e vive bem a 40 graus negativos.|1,9 m|até o ombro|W320|3|1|lung|heart|oxygen|altitude
+154|Alpes|Escala paredes quase verticais para lamber sais das pedras. No século 19, sobraram cerca de cem, num só vale italiano.|85 cm|até o ombro|W145|1|1|hundred|100|Gran Paradiso|dam|salt
+155|Montanhas do oeste da América do Norte|Não é cabra: é parente dos antílopes. Os cascos têm uma sola macia que gruda na rocha, com borda dura.|1 m|até o ombro|W160|0|0|hooves|hoof|pad|goat
+156|Japão|É o macaco que vive mais ao norte. Uns lavam batatas na água, costume que uma fêmea começou em 1953 e os outros copiaram.|55 cm|de corpo|W66|x:Papionini:1|1|potato|northern|hot spring
+157|Planaltos da Etiópia|É o único primata vivo que come sobretudo capim. Vive em bandos de centenas e troca sons que lembram conversa.|65 cm|de corpo|W100|0|2|grass|graz|vocal
+158|Montanhas do centro da China|Aguenta invernos com neve e come líquens quando faltam folhas. As narinas viradas para cima podem ajudar no frio.|65 cm|de corpo|H80|0|0|lichen|snow|cold|nose
+159|Andes, da Venezuela à Bolívia|É o único urso da América do Sul. Monta plataformas de galhos nas árvores para comer e descansar, e come sobretudo plantas.|75 cm|até o ombro|W165|1|3|South America|platform|plant
+160|Norte do Chile|Tem uns 60 pelos por poro, contra um a três dos nossos. Toma banho de poeira, porque a água custa a secar.|26 cm|de corpo|H25|1|1|hair|follicle|dust|fur
+161|Montanhas da Etiópia|É o canídeo mais raro do mundo, com cerca de 500 vivos. Lambe o néctar de flores e pode até levar pólen no focinho.|60 cm|até o ombro|W130|0|2|500|rare|nectar|endangered
+162|Montanhas da Europa, da Ásia e da África|Vive quase só de ossos: joga os grandes do alto para quebrá-los. Passa lama vermelha nas penas, que nascem brancas.|2,7 m|de asa a asa|W270|1|1|bone|drop|iron|marrow
+163|Hemisfério Norte|Mergulha a mais de 240 km/h atrás de lebres e marmotas. Na retina, tem muito mais sensores de luz por área que nós.|85 cm|de comprimento|H85|1|3|km/h|hare|speed
+164|Ásia Central e Índia|Voa por cima do Himalaia. A hemoglobina dele pega oxigênio mais fácil que a de outros gansos, e ele respira mais fundo.|75 cm|de comprimento|W72|0|0|Himalaya|hemoglobin|haemoglobin|oxygen
+165|Alpes da Nova Zelândia|É o papagaio da montanha. Resolve quebra-cabeças em etapas, e um chamado dele faz os outros começarem a brincar.|48 cm|de comprimento|W46|0|1|intelligen|play|alpine|puzzle
+166|Himalaia|O macho brilha em nove cores e a fêmea é marrom. Cava a neve com o bico em busca de raízes e insetos.|70 cm|de comprimento|W66|3|0|snow|dig|male|colour|color
+167|Andes|É o maior beija-flor do mundo. Bate as asas só umas 15 vezes por segundo; um pequeno passa de 50.|22 cm|de comprimento|H22|0|0|largest|wing|beats
+168|Lagoas salgadas dos Andes|É o único flamingo de pernas amarelas. A cor rosa vem da comida, e ele filtra algas com o bico de cabeça para baixo.|1,1 m|de altura|H112|0|0|yellow|leg|diatom|filter
+169|Alpes centrais e do leste|Dá à luz só dois filhotes prontos, sem precisar de água. No alto da montanha, a gravidez pode durar três anos.|13 cm|com a cauda|W13|1|0|years|gestation|pregnan|altitude
+170|Só no Planalto de Itatiaia, no Sudeste|Vive só no alto da Serra da Mantiqueira. Ameaçado, arqueia o corpo e mostra a barriga vermelha para avisar do veneno.|2,5 cm|de comprimento|W2.8|1|0|Itatiaia|Mantiqueira|red
+171|Rios da América do Sul|Cada uma tem uma mancha própria no pescoço, que o grupo reconhece. A família pesca junta e enfrenta até jacarés.|1,7 m|com a cauda|W165|2|0|throat|marking|family|caiman
+172|Quase toda a América do Sul|É o maior roedor vivo. Olhos, orelhas e nariz ficam no alto da cabeça, para fora d'água, e ela dorme até dentro do rio.|55 cm|até o ombro|W115|1|0|largest|rodent|water
+173|Bacia Amazônica|É o único peixe-boi só de água doce. Na seca, passa semanas quase sem comer, com o metabolismo muito lento.|2,5 m|de comprimento|W250|0|0|freshwater|fast|metabol|dry season
+174|África ao sul do Saara|Parente mais próximo das baleias em terra. A pele solta um líquido avermelhado que protege do sol e de bactérias.|1,5 m|até o ombro|W380|2|m0|whale|cetacean|sweat|sunscreen|red
+175|América do Norte|Os dentes laranja têm ferro no esmalte e nunca param de crescer. As represas dele criam lagoas para dezenas de espécies.|75 cm|de corpo|W105|0|0|iron|teeth|dam|incisor
+176|Pantanal e outras áreas alagadas|É o maior cervo da América do Sul. Membranas entre os cascos abrem os dedos e evitam que ele afunde na lama.|1,2 m|até o ombro|H185|2|1|largest|hooves|membrane|web
+177|Do México ao norte da Argentina|Acha o peixe pela ondinha na superfície, usando o eco. Pega com as garras compridas dos pés, como um gancho.|60 cm|de asa a asa|W60|1|0|echolocat|fish|claw|ripple
+178|Do México ao norte da Argentina|É a ave que voa mais alta em pé das Américas. O papo vermelho incha e fica mais vivo quando ele se agita.|2,5 m|de asa a asa|W250|1|0|tallest|flying|pouch|red
+179|Do sul dos Estados Unidos à Argentina|Balança o bico em colher dentro d'água e fecha quando algo encosta. O rosa vem dos crustáceos que ela come.|80 cm|de comprimento|H76|0|0|bill|swing|pink|crustacean
+180|Do sul dos Estados Unidos à Terra do Fogo|Cava um túnel de até uns 2 metros no barranco e põe os ovos no fundo. É o maior martim-pescador do Brasil.|40 cm|de comprimento|H40|1|2|burrow|nest|kingfisher|bank
+181|Pântanos do leste da África|Fica imóvel por horas e ataca peixes pulmonados de uma vez. O bico tem borda cortante e um gancho na ponta.|1,2 m|de altura|H122|x:Ardea:6|0|lungfish|still|bill|motionless
+182|Do Panamá à Argentina|Os dedos enormes repartem o peso, e ela anda sobre as folhas da água. O macho choca os ovos e cria os filhotes.|23 cm|de comprimento|H24|2|m0|toes|floating|male|incubat
+183|Bacia Amazônica|É o maior predador da Amazônia e quase sumiu no século 20 por causa do couro. O tom escuro ajuda a caçar à noite.|4 m|de comprimento|W400|0|m0|largest|hunt|skin|leather|night
+184|Do Nordeste do Brasil à Argentina|O focinho largo quebra cascos de caramujos e cágados. A temperatura do ninho decide se nascem machos ou fêmeas.|2 m|de comprimento|W200|1|m0|snout|snail|temperature|turtle
+185|Norte da Índia e Nepal|O focinho fino corta a água e tem uns 110 dentes para prender peixes. O macho adulto tem um calombo que faz zumbido.|4,5 m|de comprimento|W450|1|1|teeth|110|ghara|snout|buzz
+186|Bacias do Amazonas e do Orinoco|Fêmeas e filhotes conversam por sons ainda dentro do ovo e depois migram juntos pelo rio. Isso é raro em tartarugas.|75 cm|de casco|W95|0|m0|vocal|sound|hatchling|communic
+187|Bacias do Amazonas e do Orinoco|Abre a boca de repente e suga o peixe junto com a água, já que não mastiga. O focinho serve de respirador.|45 cm|de casco|W72|1|0|suck|mouth|snorkel|snout
+188|Amazônia e Guianas|Os ovos afundam na pele das costas da mãe. Cada filhote cresce num furo próprio e sai já como sapinho pronto.|15 cm|de comprimento|W15|0|0|back|skin|egg|toadlet
+189|Rios de montanha do Japão|Respira só pela pele: as dobras do corpo aumentam a área em contato com a água fria. Pode passar de 50 anos.|1,2 m|de comprimento|W125|1|0|skin|gas exchange|years|breath
+190|Boa parte da América do Sul|O girino chega a uns 25 cm e encolhe ao virar rã, que mede um quarto disso. Por isso o nome paradoxal.|7 cm|de comprimento|W8|0|0|tadpole|shrink|cm|long
+191|Cavernas da Croácia, Eslovênia e vizinhas|Vive no escuro, cego, e pode passar de 70 anos. Aguenta anos sem comer e guarda as brânquias de filhote a vida toda.|25 cm|de comprimento|W22|0|1|years|blind|food|gill
+192|Rios da América do Sul, a leste dos Andes|Ela faz sons diferentes quando briga ou encara outra. Anda em cardume para se defender, não para caçar em grupo.|25 cm|de comprimento|W25|1|2|sound|shoal|defen|acoustic
+193|Bacias do Prata e do São Francisco, no Brasil|Sobe os rios por centenas de quilômetros para desovar, saltando corredeiras. As represas cortam esse caminho.|80 cm|de comprimento|W80|1|0|migrat|spawn|dam
+194|Bacias do Prata e do São Francisco|Caça à noite, sentindo o fundo com os barbilhões cheios de sensores de gosto. É um dos maiores peixes desses rios.|1 m|de comprimento|W100|0|0|barbel|nocturnal|migrat|cm
+195|Bacias do Amazonas e do Prata|Descende de raias do mar presas no continente há milhões de anos. Perdeu a glândula de sal e não vive mais no oceano.|50 cm|de largura|W54|2|0|marine|freshwater|salt|venom|sting
+196|Amazônia e rio Essequibo|Salta mais de um metro fora d'água para pegar insetos e até filhotes de aves. O pai guarda os ovos e os filhotes na boca.|80 cm|de comprimento|W80|0|0|jump|leap|mouth|male
+197|Rios da Amazônia|Vive de sangue: entra nas brânquias de peixes grandes e corta uma artéria. O ataque a pessoas é quase todo lenda.|10 cm|de comprimento|W10|1|1|blood|gill|human
+198|Rio Negro e outros rios da Amazônia|Os pais alimentam os filhotes com um muco da própria pele. É parecido com a amamentação dos mamíferos.|15 cm|de comprimento|W14|3|0|mucus|skin|fry|parent
+199|Costa da Europa e rio Garonne, na França|A linhagem existe desde o tempo dos dinossauros. Tem placas de osso no lugar de escamas e quase sumiu pela pesca.|2 m|de comprimento|W200|0|m4|critically|scute|Garonne|Gironde
+200|Pacífico Norte|Nasce no rio, cresce no mar e volta ao mesmo rio pelo cheiro. Fica vermelho para desovar e morre logo depois.|65 cm|de comprimento|W65|1|m1|spawn|red|die|smell|olfact
+201|Rios da Europa; nasce no Atlântico|Atravessa o Atlântico até o Mar dos Sargaços para desovar e morrer. Nunca viram um ovo dela na natureza.|80 cm|de comprimento|W46|0|3|Sargasso|spawn|egg
+202|Norte da América do Sul e costa do Brasil|Nasce escuro e fica vermelho com os carotenoides dos caranguejos que come. Voltou a crescer no Paraná e em São Paulo.|60 cm|de comprimento|H56|0|0|carot|red|crab|diet
+203|Da Flórida ao Nordeste do Brasil|É parente dos elefantes, e não das baleias. Troca os dentes a vida inteira, numa fila que anda de trás para a frente.|3 m|de comprimento|W300|2|0|elephant|teeth|molar
+204|Ilhas Galápagos|É o único lagarto que come no mar. Espirra o sal por glândulas no nariz e, na falta de comida, encolhe até os ossos.|1 m|com a cauda|W85|0|m0|salt|shrink|sneez|gland
+205|Pacífico Norte|Tem a pelagem mais densa do mundo, até 160 mil fios por centímetro quadrado. Usa pedras para abrir mariscos na barriga.|1,3 m|com a cauda|W125|1|1|dense|hairs|rock|tool|cm
+206|Pacífico, do México ao Peru|O azul dos pés vem da comida fresca. O macho os exibe dançando, e a fêmea prefere os mais vivos.|80 cm|de comprimento|H72|1|3|feet|caroten|bright|danc|dance
+207|Costas tropicais da América|Dorme voando, em cochilos de segundos, às vezes com meio cérebro. As penas se encharcam, então ela não pousa no mar.|2,3 m|de asa a asa|H230|1|3|sleep|waterproof|pouch|wing
+208|Patagônia; no inverno, chega ao Brasil|Chega às praias do Brasil no inverno, seguindo correntes frias. Os casais se acham de novo todo ano pela voz.|65 cm|de altura|H66|3|m0|Brazil|mate|call|migrat
+209|Manguezais do oeste da África|É um peixe que anda em terra. Leva água na câmara das brânquias, respira pela pele e pula com a cauda.|12 cm|de comprimento|W12|2|1|skin|gill|air|land|mud
+210|Da Carolina do Norte ao Sul do Brasil|É o macho que engravida: ele fecunda os ovos na própria bolsa. Os casais dançam e mudam de cor ao se encontrar.|16 cm|de altura|H15.5|2|2|male|pouch|brood|brazil
+211|Atlântico tropical e costa do Brasil|Passa dos 300 kg e quase não tem medo de gente, o que facilitou a pesca. No Brasil, a captura é proibida.|2 m|de comprimento|W200|1|m1|kg|lb|protect|Brazil|spearfish
+212|Da Carolina do Norte ao Brasil|Anda no fundo com as nadadeiras. Entre os olhos, tem uma isca que solta uma substância química para atrair presas.|20 cm|de comprimento|W20|1|3|lure|esca|walk|bottom|pelvic
+213|Só no Brasil, do Ceará a Santa Catarina|Vive só no Brasil e raspa algas do coral com dentes fundidos em bico. A pesca derrubou muito a população.|60 cm|de comprimento|W60|0|0|endemic|Brazil|endangered|fishing
+214|Costas do Atlântico tropical|Descansa parado no fundo, bombeando água pelas brânquias. Suga a presa com uma das sucções mais fortes entre os peixes.|2,5 m|de comprimento|W245|3|0|suction|rest|bottom|pump
+215|Da Flórida ao Brasil|O filhote, preto com faixas amarelas, come parasitas da pele de outros peixes. O adulto perde as faixas e come esponjas.|35 cm|de comprimento|W36|0|0|clean|juvenile|sponge|parasit
+216|Costas do mundo todo|Cada estrela é um grupo de animais irmãos ligados pelo sangue. Colônias vizinhas se fundem só se forem parentes.|4 mm|cada animal|W5|0|0|fus|colony|zooid|histocompat|star
+217|Do Rio de Janeiro à Argentina|Só existe no sul do Atlântico. As mães vão parir nas águas rasas do Sul do Brasil, onde a pesca quase acabou com ela.|1,2 m|de comprimento|W120|1|m2|Brazil|critically|shallow|fish
+218|De Honduras a Santa Catarina|Sente campos elétricos fracos por covinhas no focinho. É o primeiro mamífero com placenta em que isso foi mostrado.|1,8 m|de comprimento|W185|0|0|electr|vibrissal|crypt|Honduras|coast
+219|Atlântico Norte e Mediterrâneo|Tem sangue quente: guarda o calor dos músculos e cruza o Atlântico em semanas. Passa de 60 km/h nas arrancadas.|2,3 m|de comprimento|W230|0|m1|warm|endotherm|km/h|heat|Mediterranean
+220|Mares tropicais do mundo todo|Pega impulso com a cauda e plana sobre as ondas para fugir. As asas são as nadadeiras do peito, muito compridas.|20 cm|de comprimento|W21|0|m3|glid|pectoral|fins|escape
+221|Todos os mares tropicais e temperados|Aquece os olhos e o cérebro com um músculo que virou aquecedor. Assim, enxerga lulas rápidas na água fria e funda.|3 m|de comprimento|W300|x:Istiophoridae:0|m0|eye|brain|heat|warm|bill
+222|Mares tropicais, inclusive no Brasil|Só foi descoberto em 1976, enroscado na âncora de um navio. Filtra camarõezinhos e segue a subida deles à noite.|5 m|de comprimento|W500|1|1|1976|anchor|krill|plankton|filter
+223|Mar fundo de vários oceanos|A mandíbula se solta e dispara para a frente numa fração de segundo. O focinho comprido sente campos elétricos.|3,5 m|de comprimento|W350|0|0|jaw|snout|electr|slingshot
+224|Mar fundo de vários oceanos|Tem uns 300 dentes de três pontas virados para dentro. A gravidez pode durar três anos e meio, das mais longas conhecidas.|1,6 m|de comprimento|W160|1|0|300|teeth|gestation|years
+225|Mares temperados e tropicais do mundo|A cauda é quase metade do corpo. Ele a chicoteia por cima da cabeça para atordoar sardinhas de uma vez.|4 m|de comprimento|W400|0|m5|tail|stun|whip|half
+226|Atlântico Norte e Ártico|É o vertebrado que vive mais: uma fêmea foi estimada em cerca de 390 anos. Só amadurece por volta dos 150.|4 m|de comprimento|W400|0|1|392|years|150|longest
+227|Mar fundo do mundo todo|A isca brilha graças a bactérias. O macho é minúsculo e só se prende à fêmea por um tempo, sem se fundir a ela.|12 cm|a fêmea|W12|0|3|male|bacteri|attach|lumin|dimorphism

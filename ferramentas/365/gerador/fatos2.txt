@@ -1,0 +1,74 @@
+73|Quase toda a América do Sul|Sem dentes, pega formigas e cupins com a língua pegajosa. Acuado, fica em pé apoiado na cauda e abre os braços com garras.|60 cm|de corpo|W105|2|3|tongue|hind|tail|tripod
+74|Cerrado e outras matas do Brasil central|Os dentes de baixo roem a casca das árvores para beber goma. É assim que ele atravessa a seca, quando faltam frutos.|21 cm|de corpo|H42|0|0|gum|exud|gouge
+75|Do sul do México ao norte da Argentina|Anda em bandos que podem passar de cem animais. Uma glândula nas costas solta o cheiro que mantém o grupo unido.|55 cm|até o ombro|W110|0|0|herd|gland|scent
+76|Do México ao norte da Argentina|Paira diante da flor como um beija-flor e bebe néctar com a língua comprida. Leva pólen de planta em planta.|5,5 cm|de corpo|W24|1|0|nectar|hover|pollinat
+77|Campos e cerrados da América do Sul|Várias fêmeas põem ovos no mesmo ninho, e quem choca é o macho. Ele cuida de dezenas de filhotes sozinho.|1,5 m|de altura|H150|0|0|male|incubat|eggs
+78|Cerrados e campos da América do Sul|Bate lagartos e cobras contra o chão antes de engolir. É parente vivo das extintas aves do terror, predadoras gigantes.|85 cm|de altura|H88|0|m0|ground|Phorusrhac|terror|snake
+79|Cerrado, Pantanal e leste da Amazônia|É a maior das araras. O bico quebra cocos de palmeira duríssimos, que são quase toda a comida dela.|1 m|com a cauda|H98|1|0|palm|nut|largest
+80|Do Panamá ao norte do Paraguai|As penas pequenas do rosto formam um desenho único em cada arara. Forma casais que ficam juntos por muitos anos.|86 cm|com a cauda|H85|1|0|face|pair|life
+81|Do Nordeste do Brasil à Argentina|O ninho de barro tem uma parede interna que esconde a câmara dos ovos do vento e dos predadores. Leva semanas para secar.|19 cm|de comprimento|W20|0|0|nest|mud|clay
+82|Matas de galeria do Cerrado|Só o macho é preto com o topete vermelho; a fêmea é verde. Vive à beira de rios, nas matas estreitas do Cerrado.|14 cm|de comprimento|H15|0|0|gallery|green|male|crest
+83|Do México ao norte da Argentina|Não tem o órgão do canto, então só sibila. O bico forte abre carcaças que os outros urubus não conseguem rasgar.|1,8 m|de asa a asa|W180|0|0|syrinx|beak|bill|carcass
+84|Quase toda a América do Sul|É um falcão que anda a pé e come carniça, insetos e filhotes. Segue queimadas para pegar os bichos que fogem.|55 cm|de comprimento|H56|0|0|fire|carrion|falcon|walk
+85|Campos e cerrados da América do Sul|É um pica-pau que vive no chão e come formigas e cupins. Faz ninho em cupinzeiros e barrancos, além de árvores.|30 cm|de comprimento|H31|1|0|termite|ground|ants
+86|Da Colômbia à Argentina|O chocalho é feito de anéis de queratina, e cada troca de pele soma um. Ele vibra dezenas de vezes por segundo.|1,2 m|de comprimento|W35|0|2|rattle|venom
+87|Do sul da Amazônia à Argentina|Na época de reprodução, esquenta o corpo por dentro e fica até 10 graus mais quente que a toca. Raro entre répteis.|1,2 m|com a cauda|W125|0|0|temperature|warm|heat|endotherm
+88|América do Sul|Não é cobra nem lagarto comum, e os olhos ficam sob a pele. Acuada, ergue a cauda junto com a cabeça para confundir.|60 cm|de comprimento|W45|0|0|tail|head|eye
+89|Do Nordeste do Brasil à Argentina|O veneno sai das glândulas atrás dos olhos só quando elas são apertadas, como numa mordida. Ele não o espirra sozinho.|18 cm|de comprimento|W20|0|2|gland|toxi|parotoid
+90|América do Norte|Balança a cabeça e varre a neve com o focinho para achar capim. Foram dezenas de milhões e sobraram poucas centenas.|1,8 m|até o ombro|W320|2|0|snow|head|million
+91|Europa e oeste da Ásia|Os clãs usam as mesmas tocas por décadas, até séculos, e trocam o capim da cama. Usam latrinas para marcar o território.|75 cm|de corpo|W88|0|2|sett|bedding|latrine|centur
+92|Europa e oeste da Ásia|A hemoglobina dela aguenta o ar viciado dos túneis. Guarda minhocas vivas, paralisadas por uma mordida na cabeça.|14 cm|de corpo|W17|0|m1|haemoglobin|hemoglobin|earthworm|paraly
+93|Leste da América do Norte|O focinho tem 22 tentáculos com cerca de 25 mil sensores de toque. Ela decide se algo é comida em 8 milésimos de segundo.|12 cm|de corpo|W18|1|2|Eimer|ray|millisecond|25,000|22
+94|Sudoeste da Europa; levado a muitos países|Come as próprias fezes macias para digerir o capim duas vezes. Os olhos dos lados veem quase tudo em volta.|40 cm|de corpo|W40|1|1|caecotro|cecotro|burrow|vision
+95|Campos e dunas do Sul do Brasil|Vive em túneis que cava com os dentes e as garras. O nome imita o som que ele faz debaixo da terra.|18 cm|de corpo|W25|0|w|burrow|Brazil|dune
+96|Centro e sul da Argentina|Forma casais para a vida toda, coisa rara em roedores. Vários casais deixam os filhotes numa creche subterrânea.|70 cm|de corpo|W62|0|0|monogam|den|pair
+97|Estepes da Rússia e da Ásia Central|O nariz inchado filtra a poeira no verão e aquece o ar no inverno. Em 2015, uma bactéria matou mais de 200 mil.|70 cm|até o ombro|W125|0|3|nose|2015|dust|bacteri
+98|Estepes da Mongólia e da China|Tem 66 cromossomos, e o cavalo doméstico tem 64. Foi extinto na natureza e voltou a partir de poucos animais de zoológico.|1,3 m|até o ombro|W215|0|1|66|chromosome|extinct
+99|Pradarias da América do Norte|Foi dado como extinto até um cachorro trazer um deles em 1981. Quase toda a dieta é de cães-da-pradaria.|40 cm|de corpo|W55|0|0|1981|prairie dog|extinct
+100|Europa|Tem milhares de espinhos, que são pelos ocos. No inverno, hiberna, e o corpo cai de 35 para uns 4 graus ou pouco mais.|23 cm|de corpo|W25|1|0|hibernat|spine|temperature
+101|Europa, África e oeste da Ásia|É quase muda: conversa batendo o bico. Voa até a África subindo em ar quente e desvia do mar, onde ele não se forma.|2 m|de asa a asa|W200|2|0|clatter|thermal|migrat
+102|Estepes da Europa e da Ásia|Está entre as aves mais pesadas que voam: o macho pode passar de 15 kg. Ele vira as penas ao avesso para se exibir.|1 m|de altura|H105|2|0|heaviest|display|kg
+103|Europa, Ásia e África|A fêmea põe os ovos nos ninhos de outras aves. O filhote nasce antes e empurra para fora os ovos dos donos.|33 cm|de comprimento|W34|3|0|parasit|nest|egg
+104|Quase toda a América do Sul|Tem esporões nas asas e ataca quem chega perto do ninho, que fica no chão. É a ave símbolo do Uruguai.|34 cm|de comprimento|H34|2|m0|spur|Uruguay|nest
+105|Leste da América do Norte|Uma dobradiça no casco de baixo deixa ela se fechar por inteiro. Vive décadas quase no mesmo pedaço de mata.|15 cm|de casco|W17|0|1|hinge|home range|plastron
+106|Pradarias da América do Norte|Primeiro finge ser perigosa. Se não funciona, vira de barriga para cima, abre a boca e se finge de morta.|60 cm|de comprimento|W22|1|1|dead|death|hiss|play
+107|Florestas da Europa central e do sul|Glândulas nas costas podem esguichar um alcaloide tóxico. O amarelo avisa. A fêmea dá à luz larvas prontas, na água.|20 cm|com a cauda|W21|0|0|alkaloid|larvae|toxi|gland
+108|Oeste e sudoeste da Europa|O macho enrola os cordões de ovos nas pernas e os carrega por semanas, até a hora de soltar os girinos na água.|5 cm|de comprimento|W5.5|0|0|egg|male|carr
+109|Hemisfério Norte|O uivo ajuda a reunir a alcateia e avisa as vizinhas. A alcateia costuma ser uma família: um casal e os filhos.|80 cm|até o ombro|W165|1|1|howl|pack|family
+110|América do Norte, Europa e Ásia|Hiberna meses sem comer, beber nem urinar, e quase não perde músculo. Os filhotes nascem no meio desse sono.|1,1 m|até o ombro|W210|1|0|hibernat|den|cubs
+111|Norte da Europa, da Ásia e da América|É o maior dos cervos. Mergulha para comer plantas do fundo de lagos e troca todo ano uma galhada que passa de 20 kg.|1,9 m|até o ombro|W290|1|0|dive|antler|largest|aquatic
+112|Ártico e florestas boreais|É o único cervo em que as fêmeas também têm galhada. No inverno, os olhos mudam de dourado para azul e captam mais luz.|1,1 m|até o ombro|W205|3|0|female|antler|eye|blue|tapetum
+113|Ártico da América e da Groenlândia|Diante de lobos, os adultos formam um círculo com os filhotes no meio. O pelo de baixo é bem mais quente que a lã de ovelha.|1,3 m|até o ombro|W215|1|2|circle|qiviut|wool|defen
+114|Alasca, Canadá e norte dos Estados Unidos|As patas largas e peludas funcionam como raquetes na neve. A população sobe e desce com a das lebres, em ciclos de uns 10 anos.|55 cm|até o ombro|W95|2|1|snowshoe|cycle|paw|hare
+115|Florestas e tundras do Norte|Tem um molar girado 90 graus para dentro, que rasga carne congelada. Segue carcaças por muitos quilômetros.|40 cm|até o ombro|W100|1|1|molar|90 degrees|frozen
+116|Montanhas da Escandinávia|A população explode a cada poucos anos, e muitos partem ao mesmo tempo. O suicídio em massa é lenda.|13 cm|de corpo|W15|1|m0|suicide|population|myth
+117|Hemisfério Norte|No inverno, fica branco, menos a ponta preta da cauda, que pode desviar o ataque de corujas e gaviões.|25 cm|de corpo|W35|2|0|white|tail|black
+118|Oceano Ártico e mares vizinhos|Os 400 a 700 bigodes sentem moluscos no fundo escuro. Ela os suga da concha usando a língua como um pistão.|3 m|de comprimento|W270|2|0|vibrissa|whisker|clam|tongue|suction
+119|Atlântico Norte e Ártico|O leite tem até 48% de gordura. O filhote branco mama por uns 12 dias, triplica de peso e a mãe vai embora.|1,7 m|de comprimento|W170|2|0|fat|12 days|pup|wean
+120|Oceano Ártico e mares vizinhos|Muda a forma da testa para mirar o som. As vértebras do pescoço são soltas, então ela vira a cabeça, coisa rara em baleias.|4 m|de comprimento|W400|1|0|melon|vertebra|neck
+121|Ártico do Atlântico|A presa é um dente que cresce em espiral através do lábio. Tem milhões de terminações nervosas e sente a água do mar.|4,5 m|sem a presa|W640|0|0|tusk|tooth|nerve
+122|Mares do Ártico|Pode viver mais de 200 anos, recorde entre os mamíferos. Pontas de arpão antigas, achadas nela, ajudaram a provar isso.|16 m|de comprimento|W1600|0|0|200 years|harpoon|age
+123|Do Ártico à Antártida|Vai de um polo ao outro e volta todo ano, mais de 70 mil km. Vê dois verões e mais luz do dia que qualquer outro animal.|75 cm|de asa a asa|W75|2|3|migrat|daylight|km
+124|Atlântico Norte|Carrega vários peixes de uma vez, presos por espinhos na língua e no céu da boca. Bate as asas debaixo d'água para nadar.|28 cm|de comprimento|H27|1|1|spine|tongue|palate|wings
+125|Florestas do Norte da América, Europa e Ásia|O rosto redondo junta o som como uma antena. Ela ouve ratos sob a neve e mergulha de pés para pegá-los.|68 cm|de comprimento|H66|1|0|snow|hear|facial
+126|Todo o Hemisfério Norte|Planeja: guarda ferramentas para usar horas depois e esconde comida longe de quem espia. Imita outros sons, até a nossa voz.|64 cm|de comprimento|W62|1|0|cache|plan|mimic|tool
+127|Sibéria e nordeste da Ásia|Aguenta congelar a dezenas de graus abaixo de zero e acorda andando. O fígado produz glicerol, um anticongelante.|12 cm|com a cauda|W12|1|0|freez|glycer|−|surviv
+128|Costa da Antártida|Rouba pedrinhas do vizinho para o ninho, que elas mantêm acima da água do degelo. Uma glândula sobre os olhos tira o sal.|70 cm|de altura|H70|0|0|stone|pebble|nest
+129|Desertos da Mongólia e da China|Bebe água mais salgada que o mar. É uma espécie separada do camelo doméstico, com poucas centenas de animais.|1,8 m|até as corcovas|W300|1|0|salt|water|species
+130|Sul da África|Enquanto o grupo cava, um fica de vigia e assobia. Os adultos ensinam os filhotes a lidar com escorpião, tirando antes o ferrão.|29 cm|de corpo|H31|0|0|sentinel|scorpion|teach
+131|Desertos do sul da África|Deixa o corpo passar de 40 graus para suar menos. Uma rede de vasos resfria o sangue antes de ele chegar ao cérebro.|1,2 m|até o ombro|W215|0|0|temperature|brain|cool
+132|Desertos do sudoeste dos Estados Unidos|Quase nunca bebe: tira água das sementes e do próprio metabolismo. Os rins fazem uma urina muito concentrada.|14 cm|de corpo|H24|0|0|water|kidney|urine|seed
+133|Norte da África e Oriente Médio|Salta em zigue-zague em duas patas, como um canguru minúsculo. Tira a água da comida e passa o dia na toca fechada.|11 cm|de corpo|W26|2|m0|hop|water|burrow|jump
+134|Desertos da África e da Ásia|Pelos espessos na sola protegem as patas da areia quente. A pegada quase some, e ele fecha os olhos na luz para não brilhar.|27 cm|até o ombro|W75|0|2|sole|foot|fur|hair
+135|Dunas do litoral da Namíbia e da África do Sul|Cega e sem orelhas visíveis, ela nada na areia. O ossinho enorme do ouvido sente a vibração dos cupins.|8 cm|de comprimento|W8.5|0|0|vibration|malleus|ear|sand
+136|Desertos da Austrália|A bolsa abre para trás, assim a areia não entra quando ele cava. Não precisa beber: a água vem da comida.|45 cm|de corpo|W70|0|0|pouch|backward|drink|water
+137|Interior da Austrália|É o maior marsupial vivo. Na seca, a mãe pausa o embrião e só retoma a gravidez quando a bolsa fica livre.|1,5 m|em pé|H150|x:Notamacropus:3|0|diapause|largest|pouch
+138|Desertos da Austrália|Nada na areia sem deixar túnel, pois ela desaba atrás dele. É cego, e os olhos são restos sob a pele.|14 cm|de comprimento|W15|0|1|eye|sand|tunnel|blind
+139|Desertos do sul dos EUA e do México|Corre a mais de 30 km/h e mata cascavéis a bicadas. De manhã, abre as penas e aquece ao sol a pele escura das costas.|56 cm|com a cauda|W57|1|0|km/h|rattlesnake|sun
+140|Desertos do sul da África|Faz ninhos coletivos que pesam toneladas e abrigam centenas de aves. As câmaras do meio guardam calor para a noite fria.|14 cm|de comprimento|W15|0|m0|nest|chamber|temperature
+141|Sudoeste dos EUA e noroeste do México|Um hormônio da saliva dele virou remédio para diabetes. Guarda gordura na cauda e passa a maior parte da vida na toca.|50 cm|com a cauda|W48|1|0|exenatide|exendin|tail|burrow
+142|Desertos do sul dos EUA e do México|Anda de lado, encostando só dois pontos na areia quente. As escamas da barriga têm covinhas que evitam escorregar.|65 cm|de comprimento|W28|3|0|sidewind|sand|horn
+143|Desertos do norte da África e da Arábia|Enterra-se na areia e deixa só os olhos e os chifres de fora. Esfrega as escamas umas nas outras e soa como uma serra.|60 cm|de comprimento|W26|0|0|bur|scales|sound|horn
+144|Desertos do oeste dos Estados Unidos|Come formigas às centenas e por isso tem um estômago enorme. Vira de lado para o sol e controla quanto calor recebe.|8 cm|sem a cauda|W12|2|0|ants|stomach|diet
+145|Norte da África e Oriente Médio|Mergulha na areia e nada nela, ondulando com as patas coladas ao corpo. As escamas quase não têm atrito.|18 cm|com a cauda|W19|1|1|swim|sand|friction
+146|Deserto do Namibe|Tem membranas entre os dedos que servem de pá e de raquete na areia. Bebe a neblina que se junta nos próprios olhos.|13 cm|com a cauda|W13|0|3|web|fog|eye|lick
