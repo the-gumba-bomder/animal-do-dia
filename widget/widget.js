@@ -93,6 +93,9 @@ const ler = () => { const probs = new Map(), last = {}; let at = 0, have = 0, he
   // Por último, o primeiro plano de cada bioma, na vertical e na horizontal: x, y, largura e altura no cenário, x e y na imagem de camadas, a raiz (x e y) e 1 se passa sobre a foto.
   return { shapes, title, roman: font("%'(),-./0123456789:;ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzÀÁÂÉÊÍÓÔÚàáâãçéêíóôõúü", 84, true), italic: font("ABCDEFGHIJLMNOPRSTUVXabcdefghijklmnopqrstuvwxyzê", 49, false), perto: Array.from({ length: 11 }, () => [0, 1].map(() => Array.from({ length: num(25) }, () => Array.from({ length: 9 }, (_, i) => num(26 + i))))) }; };
 const { shapes, title, roman, italic, perto } = ler();
+// Elementos do primeiro plano que mudaram de lugar no cenário vertical para não passar sob o texto; o capim da savana foi recortado de novo.
+perto[0][0][1] = [753,1323,227,207,203,0,930,1516,0]; perto[2][0][0] = [755,1329,225,201,203,0,880,1530,0]; perto[3][0][1] = [843,1088,120,139,288,0,1009,1400,0]; perto[8][0] = [[835,1044,128,147,462,303,1000,1145,0],[504,1376,459,160,0,303,960,1530,0]]; perto[9][0][0] = [42,1090,76,240,203,0,26,1328,0];
+const CENA = { 1: [5], 4: [3, 5], 9: [3, 4, 5], 10: [2, 4] }, CAMADA = { 1: "c", 3: "c", 4: "c", 8: "c", 9: "c", 10: "b" };
 // A curva passa por todos os pontos, com quina só onde o contorno vira de verdade.
 const smooth = P => { const n = P.length, dir = P.map((p, i) => { const a = P[(i + n - 1) % n], c = P[(i + 1) % n], u = [p[0] - a[0], p[1] - a[1]], v = [c[0] - p[0], c[1] - p[1]], lu = Math.hypot(...u) || 1, lv = Math.hypot(...v) || 1, t = [0, 1].map(k => u[k] / lu * lv + v[k] / lv * lu), l = Math.hypot(...t) || 1, turn = (u[0] * v[0] + u[1] * v[1]) / lu / lv < 0.5 ? 0 : 1; return [t[0] / l * turn, t[1] / l * turn, Math.min(lv, 2 * lu) / 3, Math.min(lu, 2 * lv) / 3]; });
   return "M" + P[0].join(" ") + P.map((p, i) => { const j = (i + 1) % n, q = P[j], s = dir[i], e = dir[j]; return "C" + [p[0] + s[0] * s[2], p[1] + s[1] * s[2], q[0] - e[0] * e[3], q[1] - e[1] * e[3], q[0], q[1]].map(v => Math.round(v * 10) / 10).join(" "); }).join("") + "Z"; };
@@ -139,33 +142,37 @@ const dayAt = (year, month, day) => Date.UTC(year, month - 1, day) / DAY;
 const FORMATS = new Map(), formatOf = (locale, options) => { const key = locale + JSON.stringify(options); if (!FORMATS.has(key)) FORMATS.set(key, new Intl.DateTimeFormat(locale, options)); return FORMATS.get(key); };
 const dayOf = (when, zone) => { const p = {}; for (const { type, value } of formatOf("en-US", { timeZone: zone, year: "numeric", month: "numeric", day: "numeric" }).formatToParts(new Date(when))) p[type] = +value; return dayAt(p.year, p.month, p.day); };
 const midnights = (now, n = 3) => Array.from({ length: n }, (_, i) => { const d = new Date(now); return { at: new Date(d.getFullYear(), d.getMonth(), d.getDate() + i + 1).getTime() + 1000, state: {} }; });
-const START = dayAt(2026, 12, 28), N = 365, BLOCO = 12, posto = n => ((n % N) + N) % N;
-// O animal de um dia. Se o bloco dele ainda não chegou, vale um dos que vêm no código.
-const bichoOf = (n, s) => { const i = posto(n); return BICHOS[i] ?? s.blocos?.[Math.floor(i / BLOCO)]?.[i % BLOCO] ?? BICHOS[i % BICHOS.length]; };
-// Traz os blocos dos dias pedidos e solta os que já passaram. Diz se todos chegaram.
-const trazer = async (s, dias) => { const quero = new Set(dias.map(posto).filter(i => i >= BICHOS.length).map(i => Math.floor(i / BLOCO))), blocos = {}; let tudo = true;
-  for (const b of quero) try { if (s.blocos?.[b]) blocos[b] = s.blocos[b]; else { const r = await fetch(REPO + "main/dados/animais/" + String(b).padStart(2, "0") + ".json"), l = await r.json(); if (!r.ok || l.length < 5) throw new Error("bloco"); blocos[b] = l; } } catch (e) { tudo = false; }
-  s.blocos = blocos; return tudo; };
+// Cada ano tem a sua lista, e o animal de 1º de janeiro é o primeiro dela. A de 2027 fica em dados/animais, e as seguintes, em dados/2028, dados/2029 e assim por diante.
+const ANO1 = 2027, N = 365, BLOCO = 12;
+// Um dia vira o ano da lista e a posição nela. Antes de 2027, valem os últimos da lista de 2027.
+const lugar = n => { const ano = Math.max(ANO1, new Date(n * DAY).getUTCFullYear()), i = n - dayAt(ano, 1, 1); return [ano, i < 0 ? ((i % N) + N) % N : i]; };
+const chave = (ano, i) => ano + "-" + String(Math.floor(i / BLOCO)).padStart(2, "0");
+// O animal de um dia. Se a lista do ano ainda não existe, vale a de 2027, e se o bloco não chegou, um dos que vêm no código.
+const bichoOf = (n, s) => { const [ano, i] = lugar(n), j = i % N, de = (a, p) => s.blocos?.[chave(a, p)]?.[p % BLOCO]; return (ano > ANO1 ? de(ano, i) : null) ?? BICHOS[j] ?? de(ANO1, j) ?? BICHOS[j % BICHOS.length]; };
+// Traz os blocos dos dias pedidos e solta os que já passaram, para nunca encher a memória do widget.
+const trazer = async (s, dias) => { const blocos = {}, falhou = new Set();
+  const pega = async (ano, i) => { const c = chave(ano, i); if (blocos[c]) return true; if (falhou.has(c)) return false; try { if (s.blocos?.[c]) blocos[c] = s.blocos[c]; else { const r = await fetch(REPO + "main/dados/" + (ano === ANO1 ? "animais" : ano) + "/" + c.slice(5) + ".json"), l = await r.json(); if (!r.ok || l.length < 5) throw new Error("bloco"); blocos[c] = l; } return true; } catch (e) { falhou.add(c); return false; } };
+  for (const n of dias) { const [ano, i] = lugar(n); if (ano > ANO1 && await pega(ano, i)) continue; if (i % N >= BICHOS.length) await pega(ANO1, i % N); }
+  s.blocos = blocos; };
 
 const frameOf = (W, H) => { const lying = W > H, [cols, rows] = lying ? [3, 2] : [2, 3], k = Math.max(W / (cols * 512), H / (rows * 512)); return { lying, cols, rows, k, ox: (W - cols * 512 * k) / 2, oy: (H - rows * 512 * k) / 2 }; };
 // O cenário em 6 pedaços: o celular reduz cada imagem a 600 pontos, e juntos eles mostram os 1536 do original. Cada pedaço passa 8 pontos por baixo do vizinho.
 const scenery = (W, H, bioma) => { const { lying, cols, rows, k, ox, oy } = frameOf(W, H);
   return Array.from({ length: 6 }, (_, i) => { const c = i % cols, r = Math.floor(i / cols), x0 = Math.max(0, c * 512 - 8), y0 = Math.max(0, r * 512 - 8), x1 = Math.min(cols * 512, c * 512 + 520), y1 = Math.min(rows * 512, r * 512 + 520);
-    return Image(FUNDO + slug(bioma) + "-" + (lying ? "horizontal-" : "vertical-") + (i + 1) + ".jpg", M.offset(ox + x0 * k, oy + y0 * k).requiredSize((x1 - x0) * k, (y1 - y0) * k), { contentScale: ContentScale.FillBounds, contentDescription: i ? "" : "Cenário do bioma" }); }); };
+    return Image(FUNDO + slug(bioma) + "-" + (lying ? "horizontal-" : "vertical-") + (i + 1) + (!lying && CENA[bioma]?.includes(i) ? "b" : "") + ".jpg", M.offset(ox + x0 * k, oy + y0 * k).requiredSize((x1 - x0) * k, (y1 - y0) * k), { contentScale: ContentScale.FillBounds, contentDescription: i ? "" : "Cenário do bioma" }); }); };
 
 widget = {
-  initialState: { day: 0, skip: 0, blocos: {} }, refreshMinutes: 720,
-  async load(ctx) { const n = dayOf(ctx.now, ctx.timeZone) - START; await trazer(ctx.state, [0, 1, 7].map(d => n + d)); },
+  initialState: { blocos: {} }, refreshMinutes: 720,
+  async load(ctx) { const n = dayOf(ctx.now, ctx.timeZone); await trazer(ctx.state, [0, 1, 7].map(d => n + d)); },
   timeline(ctx) { return midnights(ctx.now, 1); },
-  actions: { async next(ctx) { const day = dayOf(ctx.now, ctx.timeZone), s = ctx.state, n = day - START, skip = ((s.day === day ? s.skip : 0) + 1) % N; const veio = await trazer(s, [n, n + 1, n + skip]); s.skip = veio ? skip : 0; s.day = day; } },
   render(ctx) {
     const W = ctx.width, H = ctx.height, fs = ctx.fontScale, E = W < 150 ? 12 : 16, R = W - 2 * E, gap = h => Spacer(M.height(h));
-    const day = dayOf(ctx.now, ctx.timeZone), [bioma, name, latin, fact, where, photoUrl, ratio, key, dim, what] = bichoOf(day - START + (ctx.state.day === day ? ctx.state.skip : 0), ctx.state), [DEEP, panel, sky, shade] = CORES[bioma];
+    const day = dayOf(ctx.now, ctx.timeZone), [bioma, name, latin, fact, where, photoUrl, ratio, key, dim, what] = bichoOf(day, ctx.state), [DEEP, panel, sky, shade] = CORES[bioma];
     // Duas superfícies: a foto e o painel. Em pé, uma sobre a outra; deitado, lado a lado.
     const beside = W > H * 1.15, bare = H < 190, hs = Math.min(32, R * 0.135, beside ? 28 : 32), hh = bare ? 0 : Math.round(hs + (H < 300 ? 7 : 12)), body = H - 2 * E - hh, room = H < 300 ? 7 : 10, top = E + hh;
     const pw = beside ? Math.round(Math.min(R * 0.44, Math.max(170, body * 1.25))) : R, ph = beside ? body : Math.round(Math.min(body * (H < 300 ? 0.36 : 0.42), R / 1.2)), glass = beside ? [E + pw + 10, top, R - pw - 10, body] : [E, top + ph + room, R, body - ph - room];
     const fw = Math.round(Math.min(pw, ph * ratio)), fh = Math.round(Math.min(ph, pw / ratio)), frame = [E + (pw - fw) / 2, top + (ph - fh) / 2, fw, fh];
-    const { lying, k, ox, oy } = frameOf(W, H), CAMADAS = VIDRO + slug(bioma) + (lying ? "-h.png" : "-v.png");
+    const { lying, k, ox, oy } = frameOf(W, H), CAMADAS = VIDRO + slug(bioma) + (lying ? "-h.png" : (CAMADA[bioma] ?? "") + "-v.png");
     const layer = (x, y, side) => Image(CAMADAS, M.wrapContentSize({ align: Alignment.TopStart, unbounded: true }).offset(x, y).size(side, side), { contentScale: ContentScale.FillBounds, contentDescription: "" });
     // Vidro: a cópia desfocada do cenário no mesmo lugar, branco a 5%, uma borda e uma sombra.
     const pane = ([x, y, w, h]) => Box(M.offset(x, y).size(w, h).dropShadow(G, Shadow({ radius: 10, color: fade("#000000", 0.2), offset: Offset(0, 3) })).clip(G), layer(ox - x, oy - y, 3072 * k),
@@ -181,12 +188,10 @@ widget = {
         else [[1.7, 0.3], [1.2, 0.35], [0.7, 0.6]].slice(i % 3).forEach(([f, p]) => d.drawCircle({ color: fade(color, a * p), radius: r * f, center: at })); } }); };
     const header = () => { const w = widthOf(TITULO) + 4, size = Math.min(hs, (R - 2) / w * 200);
       return Canvas(M.size(Math.ceil(w * size / 200), size * 1.04).semantics({ contentDescription: "Animal do dia" }), { viewport: [w, 208] }, d => { let x = 1; for (const c of TITULO) { if (c !== " ") d.translate(x, 0, () => d.drawPath({ path: Path(title[c][1]), color: INK })); x += c === " " ? 50 : title[c][0]; } }); };
-    // A foto inteira, sem corte. Um toque mostra o próximo animal.
-    const bs = Math.min(Math.max(20, Math.min(30, fh * 0.24)), fw - 12, fh - 11);
-    const photo = Box(M.size(pw, ph), Box(M.size(pw, ph).clickable(action("next")), Box(M.align(Alignment.Center).size(fw, fh).clip(G).background(panel).border(1.5, RIM, G), { contentAlignment: Alignment.Center },
+    // A foto inteira, sem corte.
+    const photo = Box(M.size(pw, ph), Box(M.size(pw, ph), Box(M.align(Alignment.Center).size(fw, fh).clip(G).background(panel).border(1.5, RIM, G), { contentAlignment: Alignment.Center },
       Canvas(M.size(Math.min(fw, fh) * 0.36), { viewport: [20, 20] }, d => d.drawPath({ path: Path(PAW), color: fade(INK, 0.4) })),
-      Image(plain(photoUrl), M.size(fw, fh), { contentScale: ContentScale.Fit, contentDescription: "Fotografia: " + name + ". Ver outro animal" })),
-      Box(M.offset(frame[0] - E + fw - bs - 6, frame[1] - top + fh - bs - 6).size(bs).background(DEEP, CircleShape).border(1, RIM, CircleShape), { contentAlignment: Alignment.Center }, Icon("caretRight", M.size(bs * 0.56), { tint: INK, bold: true }))), near(true, frame, E, top));
+      Image(plain(photoUrl), M.size(fw, fh), { contentScale: ContentScale.Fit, contentDescription: "Fotografia: " + name }))), near(true, frame, E, top));
 
     // O painel, de cima para baixo: nome, nome científico, curiosidade, tamanho e onde vive.
     const [, , gw, gh] = glass, roomy = gw >= 250, tight = gh < 130, big = roomy && gh >= 200, left = roomy ? 18 : gw < 130 ? 10 : 13, right = roomy ? 22 : left, inner = Math.floor(gw - left - right), pad = tight ? 7 : big ? 14 : 10;

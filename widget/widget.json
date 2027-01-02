@@ -2,7 +2,7 @@
  "harness": "2.0",
  "platform": "android",
  "name": "Animal do Dia",
- "prompt": "Widget Animal do dia, no estilo e layout do Baleia do dia, com o cenário do bioma no lugar do fundo do mar. Teste do bioma 2, a selva úmida, começando pela onça-pintada: foto real inteira, nome, nome científico, curiosidade de biologia, onde vive e próximos dias, um animal por dia, com os fundos vertical e horizontal do GitHub. Change: sem nome do bioma, o nome do animal sempre à mostra ao rolar, escala com pessoa ou mão, sem próximos dias, e o fundo em resolução cheia. Change: incluir os biomas 1 e 3, com os animais, os tamanhos para a escala e os painéis na cor de cada cenário, sem repetir bioma em dias seguidos. Change: os dois painéis de baixo viram vidro fosco quase incolor, com o cenário desfocado de verdade atrás, branco a 5%, borda fina com reflexo e texto com sombra discreta. Change: incluir os biomas 3B e 4 a 10 com todos os animais, 70 no total, e a ponta de um dedo como escala dos minúsculos. Change: desfoque do vidro 60% menor e profundidade em camadas, com recortes nítidos do próprio cenário passando na frente da borda dos painéis, sombra de contato e poucas partículas de cada ambiente. Change: proposta B, com duas superfícies só, a foto e um painel de vidro com nome, nome científico, curiosidade, comparação de tamanho e onde vive, textos na fonte Figtree, silhuetas em curvas e primeiro plano feito de elementos inteiros do cenário. Change: animais de até 3 cm comparados com a ponta do dedo. Change: incluir todos os 365 animais, um para cada dia do ano, com os novos lidos do GitHub.",
+ "prompt": "Widget Animal do dia, no estilo e layout do Baleia do dia, com o cenário do bioma no lugar do fundo do mar. Teste do bioma 2, a selva úmida, começando pela onça-pintada: foto real inteira, nome, nome científico, curiosidade de biologia, onde vive e próximos dias, um animal por dia, com os fundos vertical e horizontal do GitHub. Change: sem nome do bioma, o nome do animal sempre à mostra ao rolar, escala com pessoa ou mão, sem próximos dias, e o fundo em resolução cheia. Change: incluir os biomas 1 e 3, com os animais, os tamanhos para a escala e os painéis na cor de cada cenário, sem repetir bioma em dias seguidos. Change: os dois painéis de baixo viram vidro fosco quase incolor, com o cenário desfocado de verdade atrás, branco a 5%, borda fina com reflexo e texto com sombra discreta. Change: incluir os biomas 3B e 4 a 10 com todos os animais, 70 no total, e a ponta de um dedo como escala dos minúsculos. Change: desfoque do vidro 60% menor e profundidade em camadas, com recortes nítidos do próprio cenário passando na frente da borda dos painéis, sombra de contato e poucas partículas de cada ambiente. Change: proposta B, com duas superfícies só, a foto e um painel de vidro com nome, nome científico, curiosidade, comparação de tamanho e onde vive, textos na fonte Figtree, silhuetas em curvas e primeiro plano feito de elementos inteiros do cenário. Change: animais de até 3 cm comparados com a ponta do dedo. Change: incluir todos os 365 animais, um para cada dia do ano, com os novos lidos do GitHub. Change: 1 animal fixo por dia a partir de 1º de janeiro, trocando por volta de 00:00, sem a setinha na foto, com uma lista nova de animais a cada 1º de janeiro, lida do GitHub por ano, sem repetir animais. Change: a esponja do lado esquerdo do mar profundo mais baixa, e nenhum elemento decorativo em primeiro plano embaixo do texto dos painéis.",
  "look": {
   "level": 3,
   "style": "Clareira",
@@ -26,6 +26,11 @@
    "origin": "asked",
    "words": "um animal por dia",
    "every": 1440
+  },
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 720
   }
  ]
 }
